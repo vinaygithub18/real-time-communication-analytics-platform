@@ -1,0 +1,59 @@
+# macOS
+.DS_Store
+
+# Logs
+*.log
+logs/
+backend/backend.log
+
+# Env files (do not commit secrets)
+.env
+**/.env
+*.local
+**/*.local
+
+# Go
+backend/bin/
+backend/build/
+backend/debug/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+coverage.out
+
+# Node / Frontend
+frontend/node_modules/
+**/node_modules/
+frontend/dist/
+**/dist/
+frontend/.vite/
+**/.vite/
+frontend/.turbo/
+**/.turbo/
+pnpm-lock.yaml
+yarn.lock
+package-lock.json
+
+# Vite/Tailwind caches
+frontend/.cache/
+**/.cache/
+
+# Editor/Tooling
+.idea/
+.vscode/
+*.swp
+*.swo
+*.orig
+
+# Coverage
+frontend/coverage/
+**/coverage/
+
+# Misc
+tmp/
+**/tmp/
+
